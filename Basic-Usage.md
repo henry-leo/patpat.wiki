@@ -1,5 +1,3 @@
-# Basic Usage
-
 Load Patpat package and create runtime environment:
 
 ```Python

@@ -1,7 +1,8 @@
-## Python Version
+## Installation
+### Python Version
 Patpat supports Python’s version 3.8 and above.
 
-## Dependencies
+### Dependencies
 When Patpat is installed, some packages are automatically installed, as shown below.
 
 * [Requests](https://requests.readthedocs.io/en/latest/) is used to visit the database API.
@@ -9,7 +10,7 @@ When Patpat is installed, some packages are automatically installed, as shown be
 * [tqdm](https://tqdm.github.io/) provides progress bar support.
 * [pandas](https://pandas.pydata.org/docs/)
 
-## Install Patpat from PyPI
+### Install Patpat from PyPI
 ```python
 pip install patpat
 ```

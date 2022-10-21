@@ -1,0 +1,27 @@
+## Patpat的运行环境
+需要创建一个目录```patpat_env```使得Patpat得以正常运行，该目录包含四个子目录，如下：
+```
+patpat_env/
+    |-- logs/
+    |-- tmp/
+    |-- result/
+    |-- proteome/
+```
+* ```logs```存放日志。
+* ```tmp```存放缓存，以实现断点续传。
+* ```result```存放搜索结果。
+* ```proteome```存放描述蛋白质组序列的FASTA文件
+
+构建运行环境的方法被封装于函数```utility.init()```中。另外，通过函数```utility.initiate_uniprot_proteome_catalog()```，
+可从UniProt数据库下载蛋白质组索引文件，这是Patpat从UniProt下载蛋白质组FASTA所必要的文件。
+```python
+import patpat.utility as utility
+utility.init()
+utility.initiate_uniprot_proteome_catalog()
+```
+运行之后：
+```
+patpat_env/
+    |-- proteome/
+        |-- UP_README_yyyy-mm-dd
+```

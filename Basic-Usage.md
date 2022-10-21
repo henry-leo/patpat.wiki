@@ -1,5 +1,7 @@
+## Quick Start
+If you succeed in installing Patpat, Let's move on. Otherwise, please go to **[Installation](https://github.com/henry-leo/Patpat/wiki/Installation)**.
+### Basic Usage
 Load Patpat package and create runtime environment:
-
 ```Python
 import patpat.hub as hub
 import patpat.mapper as mapper

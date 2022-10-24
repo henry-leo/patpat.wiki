@@ -1,4 +1,5 @@
 ## Installation
+Thank you for your interest in Patpat, your use is our greatest support!
 ### Python Version
 Patpat supports Python’s version 3.8 and above.
 
@@ -11,6 +12,6 @@ When Patpat is installed, some packages are automatically installed, as shown be
 * [pandas](https://pandas.pydata.org/docs/)
 
 ### Install Patpat from PyPI
-```python
+```
 pip install patpat
 ```

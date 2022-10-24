@@ -1,4 +1,4 @@
-## 通过QueryHub构建搜索配置
+## 通过 QueryHub 构建搜索配置
 Patpat采取双维度——蛋白质水平和肽段水平——的策略对公开数据库进行搜索。在搜索之前，Patpat需要确定搜索配置，即确定应该搜索的蛋白质序列和肽段序列。
 ### 1 快速构建配置
 在项目[README](https://github.com/henry-leo/Patpat)中已经介绍：

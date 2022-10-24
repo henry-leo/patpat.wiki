@@ -12,8 +12,9 @@ patpat_env/
 * ```result```存放搜索结果。
 * ```proteome```存放描述蛋白质组序列的FASTA文件
 
+### 首次运行
 构建运行环境的方法被封装于函数```utility.init()```中。另外，通过函数```utility.initiate_uniprot_proteome_catalog()```，
-可从UniProt数据库下载蛋白质组索引文件，这是Patpat从UniProt下载蛋白质组FASTA所必要的文件。
+可从UniProt数据库下载[蛋白质组索引文件](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/README)，这是Patpat从UniProt下载蛋白质组FASTA所必要的文件。
 ```python
 import patpat.utility as utility
 utility.init()

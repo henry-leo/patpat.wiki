@@ -17,6 +17,7 @@ In the current version, Patpat supports databases as below:
 * [PRIDE](https://www.ebi.ac.uk/pride/)
 * [iProX](https://www.iprox.cn/)
 
+***
 ### Menu
 
 [English](https://github.com/henry-leo/Patpat/wiki/Installation)
@@ -27,7 +28,6 @@ In the current version, Patpat supports databases as below:
   - [Search for datasets via MapperHub](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub)
 - [Tutorial: Extending Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
 
-*** 
 
 [简体中文](https://github.com/henry-leo/Patpat/wiki/Installation_zh)
 - [安装 Patpat](https://github.com/henry-leo/Patpat/wiki/Installation_zh)

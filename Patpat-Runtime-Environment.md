@@ -30,3 +30,5 @@ patpat_env/
     |-- proteome/
         |-- UP_README_yyyy-mm-dd
 ```
+
+That should get Patpat up and running, so let's build a search config! [Build search config via QueryHub]()

@@ -14,3 +14,5 @@ Patpat安装时，以下包会自动安装：
 ```
 pip install patpat
 ```
+
+如果你想了解Patpat的使用方法，欢迎继续阅读[快速上手]()

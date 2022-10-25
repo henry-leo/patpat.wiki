@@ -62,3 +62,5 @@ q.peptide_query()
 ```python
 conf_ = q.get_query_config()
 ```
+
+搞到搜索配置了！加油，接下来就是正式搜索环节！[通过 MapperHub 搜索数据集]()

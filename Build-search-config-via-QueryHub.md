@@ -76,3 +76,5 @@ q.peptide_query()
 ```python
 conf_ = q.get_query_config()
 ```
+
+Got the search config! Come on, it's time for the search part! [Search for datasets via MapperHub]()

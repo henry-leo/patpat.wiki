@@ -7,7 +7,8 @@ Patpat supports Python’s version 3.8 and above.
 When Patpat is installed, some packages are automatically installed, as shown below.
 
 * [Requests](https://requests.readthedocs.io/en/latest/) is used to visit the database API.
-* [Pyteomics](https://pyteomics.readthedocs.io/en/latest/index.html) is used to process some data formats of biology. For example, Patpat implemented *In-Silico* enzymatic to FASTA files by Pyteomics.
+* [Pyteomics](https://pyteomics.readthedocs.io/en/latest/index.html) is used to process some data formats of biology.
+For example, Patpat implemented *In-Silico* enzymatic to FASTA files by Pyteomics.
 * [tqdm](https://tqdm.github.io/) provides progress bar support.
 * [pandas](https://pandas.pydata.org/docs/)
 
@@ -15,3 +16,5 @@ When Patpat is installed, some packages are automatically installed, as shown be
 ```
 pip install patpat
 ```
+
+Next, 

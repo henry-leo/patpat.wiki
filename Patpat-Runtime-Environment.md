@@ -1,5 +1,5 @@
 ## Patpat Runtime Environment
-We need to create a directory ``patpat_env`` to enable Patpat to run properly,
+We need to create a directory `patpat_env` to enable Patpat to run properly,
 which contains four subdirectories, as follows:
 ```
 patpat_env/
@@ -8,14 +8,14 @@ patpat_env/
     |-- result/
     |-- proteome/
 ```
-* ```logs/``` store logs
-* ```tmp/``` store cache to enable breakpoint transfers
-* ```result/``` store search results
-* ```proteome/``` store the FASTA file describing the proteome sequence
+* `logs/` store logs
+* `tmp/` store cache to enable breakpoint transfers
+* `result/` store search results
+* `proteome/` store the FASTA file describing the proteome sequence
 
 ### First run
-The methods for building the runtime environment are encapsulated in the function ``utility.init()``.
-In addition, through function ```utility.initiate_uniprot_proteome_catalog()```,
+The methods for building the runtime environment are encapsulated in the function `utility.init()`.
+In addition, through function `utility.initiate_uniprot_proteome_catalog()`,
 [Proteome index file](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/README) 
 is possible to download from the UniProt database, which is the file necessary for Patpat to
 download the proteome FASTA from UniProt.

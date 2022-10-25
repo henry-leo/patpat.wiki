@@ -31,4 +31,5 @@ patpat_env/
         |-- UP_README_yyyy-mm-dd
 ```
 
-That should get Patpat up and running, so let's build a search config! [Build search config via QueryHub]()
+That should get Patpat up and running, so let's build a search config! 
+[Build search config via QueryHub](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub)

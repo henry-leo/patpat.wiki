@@ -77,4 +77,5 @@ q.peptide_query()
 conf_ = q.get_query_config()
 ```
 
-Got the search config! Come on, it's time for the search part! [Search for datasets via MapperHub]()
+Got the search config! Come on, it's time for the search part! 
+[Search for datasets via MapperHub](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub)

@@ -41,4 +41,5 @@ result = m.export()
 
 它们被保存于`patpat_envs/result/<task_uuid`。
 
-有其他感兴趣的数据库？想要开发属于自己的搜索流程吗？来[教程：可扩展的 Patpat]()学习 Patpat 的接口吧！
+有其他感兴趣的数据库？想要开发属于自己的搜索流程吗？
+来[教程：可扩展的 Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)学习 Patpat 的接口吧！

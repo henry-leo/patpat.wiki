@@ -49,4 +49,5 @@ However, four keys are necessarily present in each result:
 They are stored in `patpat_envs/result/<task_uuid>`.
 
 Have other databases of interest? Want to develop your own search process? 
-Come to [Tutorial: Extending Patpat]() to learn about Patpat's interface!
+Come to [Tutorial: Extending Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
+to learn about Patpat's interface!

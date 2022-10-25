@@ -29,4 +29,5 @@ patpat_env/
         |-- UP_README_yyyy-mm-dd
 ```
 
-这样Patpat应该就能正常运行了，让我们开始构建搜索配置吧！[通过 QueryHub 构建搜索配置]()
+这样Patpat应该就能正常运行了，让我们开始构建搜索配置吧！
+[通过 QueryHub 构建搜索配置](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub_zh)

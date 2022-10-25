@@ -17,4 +17,4 @@ For example, Patpat implemented *In-Silico* enzymatic to FASTA files by Pyteomic
 pip install patpat
 ```
 
-Next, dive into [Quick Start]()!
+Next, dive into [Quick Start](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment)!

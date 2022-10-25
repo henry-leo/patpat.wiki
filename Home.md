@@ -17,9 +17,6 @@ In the current version, Patpat supports databases as below:
 * [PRIDE](https://www.ebi.ac.uk/pride/)
 * [iProX](https://www.iprox.cn/)
 
-### Recommended reading order for Wiki 
-Under development...
-
 ### Menu
 
 [English](https://github.com/henry-leo/Patpat/wiki/Installation)

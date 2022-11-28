@@ -11,6 +11,10 @@ After getting datasets for interest, users easily integrated into other tools ba
 On the other hand, 
 Patpat is an extensible and pluggable framework and encourages users to implement their search plan based on Patpat.
 
+### Why is Patpat special
+
+
+
 ### Supported Database
 In the current version, Patpat supports databases as below:
 

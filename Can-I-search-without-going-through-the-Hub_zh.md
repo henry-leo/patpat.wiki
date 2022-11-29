@@ -51,7 +51,7 @@ from patpat import logger
 from patpat import retriever
 
 # Logger module for testing, with console output available through TestLogger when using other modules alone
-l = logger.TestLogger()  
+l = logger.TestLogger()
 
 r = retriever.PrideProteinRetriever()
 r.request_word = "Q9CWY9"
@@ -99,6 +99,7 @@ output = r.response
 接下来，让我们看看Mapper模块该怎么用！
 
 ### 3 Mapper模块：调用retriever模块并实现检索功能
+
 Mapper模块根据面向数据库的不同构建不同的类，每个类自行调用对应的retriever实现搜索。通过protein/peptide retriever实现蛋白质/肽段水平的检索，
 在通过project retriever实现蛋白质对项目的映射。此外，每个类也需要实现其他功能：
 
@@ -136,12 +137,14 @@ output = m.export()
 ```
 
 ### 4 Querier模块：该模块用于建立需要检索的配置信息
+
 完成映射所需要的配置信息有蛋白质的元数据和需要检索的肽段序列。
 必要的蛋白质元数据有：蛋白质识别符、蛋白质所属物种或组织、蛋白质序列，其中蛋白质序列用于产生需要检索的肽段序列。
 
+典型用法示例：
+
 ```python
 from patpat import querier
-
 
 p1 = querier.UniProtProteinQuerier()
 p1.identifier = 'E9PV96'
@@ -156,7 +159,10 @@ digestion_params_, source_, filtered_peptides_ = p2.get_properties()
 ```
 
 ### 5 Logger模块：日志记录器模块
+
 CoreLogger用于生成日志和搜索临时文件，建议配合hub.py和viewer.py使用。
+
+典型用法示例：
 
 ```python
 from patpat import logger
@@ -169,6 +175,8 @@ l.set_tmp()
 ```
 
 ### 6 Checker模块：此模块用于确认外部蛋白质组学数据库的连通性
+
+典型用法示例：
 
 ```python
 from patpat import checker
@@ -183,4 +191,5 @@ c.check()
 ```
 
 ## 结语
-意犹未尽吗？开始了解如何扩展Patpat吧！
+
+意犹未尽吗？开始了解如何[*扩展 Patpat*](https://github.com/henry-leo/Patpat/wiki/Under-development) 吧！

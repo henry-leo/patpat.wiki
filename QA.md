@@ -1,4 +1,4 @@
-# QA
+# Q&A
 
 Welcome to the Q&A page, I hope this solves your problem!
 

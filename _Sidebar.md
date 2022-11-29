@@ -13,7 +13,7 @@
 - [Tutorial: Extending Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
 - [**QA**](https://github.com/henry-leo/Patpat/wiki/QA)
   - [How to check the connectivity of Patpat with external databases?](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-Patpat-with-external-databases)
-  - [What exactly does Patpat output? How should I view it?](https://github.com/henry-leo/Patpat/wiki/QA#what-exactly-does-patpat-output-and-how-should-i-view-it)*
+  - [What exactly does Patpat output? How should I view it?](https://github.com/henry-leo/Patpat/wiki/QA#what-exactly-does-patpat-output-and-how-should-i-view-it)
 
 ***
 

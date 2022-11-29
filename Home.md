@@ -38,10 +38,10 @@ In the current version, Patpat supports databases as below:
   - [Can I search without going through the Hub？](https://github.com/henry-leo/Patpat/wiki/Can-I-search-without-going-through-the-Hub)
 - [Tutorial: Extending Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
 - [**QA**](https://github.com/henry-leo/Patpat/wiki/QA)
-  - [How to check the connectivity of Patpat with external databases?](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-Patpat-with-external-databases)
-  - [What exactly does Patpat output? How should I view it?](https://github.com/henry-leo/Patpat/wiki/QA#what-exactly-does-patpat-output-and-how-should-i-view-it)*
+  - [How to check the connectivity of Patpat with external databases?](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-patpat-with-external-databases)
+  - [What exactly does Patpat output? How should I view it?](https://github.com/henry-leo/Patpat/wiki/QA#what-exactly-does-patpat-output-and-how-should-i-view-it)
 
-***
+---
 
 **简体中文**
 - [安装 Patpat](https://github.com/henry-leo/Patpat/wiki/Installation_zh)
@@ -54,5 +54,5 @@ In the current version, Patpat supports databases as below:
   - [不通过Hub能否进行搜索？单独使用各模块](https://github.com/henry-leo/Patpat/wiki/Can-I-search-without-going-through-the-Hub_zh)
 - [教程：可扩展的 Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
 - [**常见问题及其回答**](https://github.com/henry-leo/Patpat/wiki/QA_zh)
-  - [如何检查Patpat与外部数据库的连接性？](https://github.com/henry-leo/Patpat/wiki/QA_zh#如何检查Patpat与外部数据库的连接性？)
-  - [Patpat到底输出什么？该如何查看？](https://github.com/henry-leo/Patpat/wiki/QA_zh#Patpat到底输出什么？该如何查看？)
+  - [如何检查Patpat与外部数据库的连接性？](https://github.com/henry-leo/Patpat/wiki/QA_zh#如何检查patpat与外部数据库的连接性)
+  - [Patpat到底输出什么？该如何查看？](https://github.com/henry-leo/Patpat/wiki/QA_zh#patpat到底输出什么该如何查看)

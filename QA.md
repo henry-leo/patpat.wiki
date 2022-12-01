@@ -52,7 +52,7 @@ files contain.
 ### result.tsv
 
 Each line in `result.tsv` contains information about the three results of an project:
-the title, the summary and the Website. users can access the project page in the public database directly via the URL.
+**the title, the summary and the Website**. users can access the project page in the public database directly via the URL.
 
 `.tsv` is a text format file that stores data in a tabular structure,
 see [*WiKi*](https://en.wikipedia.org/wiki/Tab-separated_values) for details.
@@ -71,7 +71,12 @@ A bit abstract! Let us look at an example.
 The `"<Database name>"` in `result.json` is determined by the `Mapper` class selected by the user.
 In other words, the search for several databases will result in several database results, intuitive, right?
 In addition, the properties are determined by the database, and the information is not guaranteed by Patpat.
-However, there are a few attributes that Patpat constructs.
+However, **there are a few attributes that Patpat constructs**:
+
+- `summary`：Summary of the project
+- `website`：Website of the project
+- `protein`：Mapping of Protein-level via public database
+- `peptides`：Mapping of Peptides-level via public database
 
 The content of `result.json` is structured as follows:
 

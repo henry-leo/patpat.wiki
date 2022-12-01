@@ -47,7 +47,7 @@ patpat_env/
 ### result.tsv
 
 简单来说，`result.tsv`的内容是`result.json`的子集，是由`result.json`再格式化而来的，方便用户直接进行查看和筛选的文件。
-`result.tsv`中每一行保存着一个项目结果三个的信息：标题、摘要、网址。其中，用户可通过网址直接访问该项目在公开数据库中的页面。
+`result.tsv`中每一行保存着一个项目结果三个的信息：**标题、摘要、网址**。其中，用户可通过网址直接访问该项目在公开数据库中的页面。
 
 `.tsv`是以表格结构储存数据的文本格式文件，详情请见 [*WiKi*](https://en.wikipedia.org/wiki/Tab-separated_values)，
 大多数表格编辑软件都提供支持，如Microsoft Excel等。
@@ -57,7 +57,7 @@ patpat_env/
 `.json`是“属性-值”结构的文件，很容易字符串化，详情请见 [*WiKi*](https://en.wikipedia.org/wiki/JSON)。
 
 `result.json`中的`"<Database name>"`是由用户选择的`Mapper`类决定的，换句话说，搜索几个数据库就有几个数据库结果，很直观对吧~
-另外，对于各个项目的属性则是由所属数据库决定的，信息丰度并不由Patpat保证。但是，有几个属性则是Patpat构建的：
+另外，对于各个项目的属性则是由所属数据库决定的，信息丰度并不由Patpat保证。但是，**有几个属性则是Patpat构建的**：
 
 - `summary`：项目摘要
 - `website`：项目网址

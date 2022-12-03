@@ -3,7 +3,7 @@
 
 **English**
 - [Installation](https://github.com/henry-leo/Patpat/wiki/Installation)
-- **Quick Start**
+- **Basic Usage**
   - [Patpat Runtime Environment](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment)
   - [Build search config via QueryHub](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub)
   - [Search for datasets via MapperHub](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub)
@@ -19,7 +19,7 @@
 
 **简体中文**
 - [安装 Patpat](https://github.com/henry-leo/Patpat/wiki/Installation_zh)
-- **快速上手**
+- **基本用法**
   - [构建 Patpat 的运行环境](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment_zh)
   - [通过 QueryHub 构建搜索配置](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub_zh)
   - [通过 MapperHub 搜索数据集](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub_zh)

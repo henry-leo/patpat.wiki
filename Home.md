@@ -22,6 +22,7 @@ In the current version, Patpat supports databases as below:
 
 * [PRIDE](https://www.ebi.ac.uk/pride/)
 * [iProX](https://www.iprox.cn/)
+* [MassIVE](https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp) *new!*
 
 ---
 
@@ -29,7 +30,7 @@ In the current version, Patpat supports databases as below:
 
 **English**
 - [Installation](https://github.com/henry-leo/Patpat/wiki/Installation)
-- **Quick Start**
+- **Basic Usage**
   - [Patpat Runtime Environment](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment)
   - [Build search config via QueryHub](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub)
   - [Search for datasets via MapperHub](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub)
@@ -38,14 +39,14 @@ In the current version, Patpat supports databases as below:
   - [Can I search without going through the Hub？](https://github.com/henry-leo/Patpat/wiki/Can-I-search-without-going-through-the-Hub)
 - [Tutorial: Extending Patpat](https://github.com/henry-leo/Patpat/wiki/Under-development)
 - [**Q&A**](https://github.com/henry-leo/Patpat/wiki/QA)
-  - [How to check the connectivity of Patpat with external databases?](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-patpat-with-external-databases)
+  - [How to check the connectivity of Patpat with external databases?](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-Patpat-with-external-databases)
   - [What exactly does Patpat output? How should I view it?](https://github.com/henry-leo/Patpat/wiki/QA#what-exactly-does-patpat-output-and-how-should-i-view-it)
 
----
+***
 
 **简体中文**
 - [安装 Patpat](https://github.com/henry-leo/Patpat/wiki/Installation_zh)
-- **快速上手**
+- **基本用法**
   - [构建 Patpat 的运行环境](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment_zh)
   - [通过 QueryHub 构建搜索配置](https://github.com/henry-leo/Patpat/wiki/Build-search-config-via-QueryHub_zh)
   - [通过 MapperHub 搜索数据集](https://github.com/henry-leo/Patpat/wiki/Search-for-datasets-via-MapperHub_zh)

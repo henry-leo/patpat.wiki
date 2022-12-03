@@ -6,23 +6,29 @@ Welcome to the Q&A page, I hope this solves your problem!
 
 ## How to check the connectivity of Patpat with external databases
 
-Try using the `patpat.checker.Checker` class. Patpat features a peptides-level dataset search.
-Therefore the `<Database>PeptideRetriever` class is used when checking connections to external data,
-such as the `PridePeptideRetriever` class.
-
+#### 1. Testing the connectivity of individual databases
+Try using the `patpat.checker` module. Take the PRIDE database, for example,
+using the `patpat.checker.PrideChecker` class.
 ```python
 from patpat import checker
-from patpat import retriever
 
-c = checker.Checker()
-c.peptide_retrievers = [
-    retriever.PridePeptideRetriever(),
-    retriever.IProXPeptideRetriever()
-]
-c.check()
+c = checker.PrideChecker()
+m = c.check()
 ```
+Returns `patpat.mapper.PrideMapper()` if the Patpat connection to the PRIDE database is working. Otherwise,
+it returns `None`.
 
-It is easy to see that the class `Checker` design also follows the builder pattern.
+#### 2. Test the connectivity of all the databases supported by Patpat
+The `CheckHub` class in the `hub` module integrates the Patpat-supported `checker.<databse>Checker`.
+```python
+from patpat import hub
+
+c = hub.CheckerHub()
+t = c.check()
+```
+As above, `hub.CheckerHub().check()` will return a list of `Mapper` databases connected properly to Patpat.
+
+It is easy to see that the class `Checker` design also follows the factory pattern.
 
 ---
 
@@ -49,7 +55,7 @@ As you can see, Patpat is in `.json` and `.tsv` formats as the output.
 You will certainly not be satisfied with this answer, and I will go into more detail about what information these two
 files contain.
 
-### result.tsv
+### 1. result.tsv
 
 Each line in `result.tsv` contains information about the three results of an project:
 **the title, the summary and the Website**. users can access the project page in the public database directly via the URL.
@@ -58,7 +64,7 @@ Each line in `result.tsv` contains information about the three results of an pro
 see [*WiKi*](https://en.wikipedia.org/wiki/Tab-separated_values) for details.
 Support is provided by most table editing software, such as Microsoft Excel.
 
-### result.json
+### 2. result.json
 
 `.json` is an "attribute-value" structured file that can be easily stringified.
 See [*WiKi*](https://en.wikipedia.org/wiki/JSON) for details.

@@ -7,7 +7,9 @@
 * `task`: 可选，本次搜索任务的uuid，用于任务的断点续传。任务正式开始后，可通过`MapperHub.config`获得。
 
 首先传入`QueryHub`的配置信息。
-在这里，我们选择两个映射器——`PrideMapper()`和`IProXMapper()`——用于搜索。映射器类存放于```mapper```模块。
+在这里，我们选择两个映射器——`PrideMapper()`和`IProXMapper()`——用于搜索。 映射器类存放于```mapper```模块。
+（请注意数据库与Patpat的连通性，详情请见[*Q&A*](https://github.com/henry-leo/Patpat/wiki/QA_zh#如何检查patpat与外部数据库的连接性)）
+
 另外，由于是首次执行搜索任务，`task`留空。
 ```python
 m = hub.MapperHub(config=q.get_query_config(),

@@ -11,6 +11,10 @@ It is available via `MapperHub.config` after the task has started.
 First enter the config information for `QueryHub`. 
 Here we choose two mappers (`PrideMapper` and `IProXMapper`) for searching. 
 The mapper classes are stored in the `mapper` module.
+(Please note the connectivity of the database to Patpat, 
+see [*Q&A*](https://github.com/henry-leo/Patpat/wiki/QA#how-to-check-the-connectivity-of-Patpat-with-external-databases)
+for details)
+
 Also, leave `task` blank as it is the first time the search task is performed.
 ```python
 m = hub.MapperHub(config=q.get_query_config(),

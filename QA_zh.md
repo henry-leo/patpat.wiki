@@ -6,22 +6,27 @@
 
 ## 如何检查Patpat与外部数据库的连接性？
 
-尝试使用`patpat.checker.Checker`类。 Patpat的特色是肽段水平的数据集搜索，
-因此在检查与外部数据的连接时使用的是`<Database>PeptideRetriever`类，如`PridePeptideRetriever`类。
-
+#### 1. 测试单个数据库的连通性
+尝试使用`patpat.checker`模块。以PRIDE数据库为例，使用`patpat.checker.PrideChecker`类：
 ```python
 from patpat import checker
-from patpat import retriever
 
-c = checker.Checker()
-c.peptide_retrievers = [
-    retriever.PridePeptideRetriever(),
-    retriever.IProXPeptideRetriever()
-]
-c.check()
+c = checker.PrideChecker()
+m = c.check()
 ```
+如果 Patpat 与 PRIDE 数据库连接正常，则会返回`patpat.mapper.PrideMapper()`，否则返回`None`。
 
-不难看出，`Checker`类的设计也遵循建造者模式。
+#### 2. 测试Patpat所支持的全部数据库的连通性
+`hub`模块中的`CheckHub`类，整合了Patpat支持的`checker.<databse>Checker`：
+```python
+from patpat import hub
+
+c = hub.CheckerHub()
+t = c.check()
+```
+同上，`hub.CheckerHub().check()`将返回一个列表，包含与 Patpat 连接正常的数据库`Mapper`。
+
+不难看出，`Checker`类的设计也遵循工厂模式。
 
 ---
 
@@ -44,7 +49,7 @@ patpat_env/
 
 可见，Patpat是以`.json`和`.tsv`格式作为输出。大家肯定不会满足这个答案，接下来我将详细介绍这两个文件包含什么信息。
 
-### result.tsv
+### 1. result.tsv
 
 简单来说，`result.tsv`的内容是`result.json`的子集，是由`result.json`再格式化而来的，方便用户直接进行查看和筛选的文件。
 `result.tsv`中每一行保存着一个项目结果三个的信息：**标题、摘要、网址**。其中，用户可通过网址直接访问该项目在公开数据库中的页面。
@@ -52,7 +57,7 @@ patpat_env/
 `.tsv`是以表格结构储存数据的文本格式文件，详情请见 [*WiKi*](https://en.wikipedia.org/wiki/Tab-separated_values)，
 大多数表格编辑软件都提供支持，如Microsoft Excel等。
 
-### result.json
+### 2. result.json
 
 `.json`是“属性-值”结构的文件，很容易字符串化，详情请见 [*WiKi*](https://en.wikipedia.org/wiki/JSON)。
 

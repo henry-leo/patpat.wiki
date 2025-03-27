@@ -13,7 +13,7 @@
 另外，由于是首次执行搜索任务，`task`留空。
 ```python
 m = hub.MapperHub(config=q.get_query_config(),
-                  mappers=[mapper.PrideMapper(),
+                  mappers=[mapper.MassIVEMapper(),
                            mapper.IProXMapper(),
                            ],
                   task=None

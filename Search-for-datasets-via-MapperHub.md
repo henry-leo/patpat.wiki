@@ -18,7 +18,7 @@ for details)
 Also, leave `task` blank as it is the first time the search task is performed.
 ```python
 m = hub.MapperHub(config=q.get_query_config(),
-                  mappers=[mapper.PrideMapper(),
+                  mappers=[mapper.MassIVEMapper(),
                            mapper.IProXMapper(),
                            ],
                   task=None

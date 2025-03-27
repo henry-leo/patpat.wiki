@@ -20,7 +20,7 @@ Patpat is an extensible and pluggable framework and encourages users to implemen
 
 In the current version, Patpat supports databases as below:
 
-* [PRIDE](https://www.ebi.ac.uk/pride/)
+* [PRIDE](https://www.ebi.ac.uk/pride/) (Pending, due to PRIDE API v3 upgrade)
 * [iProX](https://www.iprox.cn/)
 * [MassIVE](https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp) *new!*
 

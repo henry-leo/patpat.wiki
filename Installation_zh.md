@@ -11,8 +11,19 @@ Patpat安装时，以下包会自动安装：
 * [pandas](https://pandas.pydata.org/docs/)
 
 ### 通过 pip 安装 Patpat
-```
+**注意：这个方式不会获得最新的更新**
+```cmd
 pip install patpat
 ```
+
+### 通过GitHub拉取，并通过UV安装依赖（推荐）
+安装前请确保有合适的 Python 环境（>=3.8）
+```cmd
+git clone https://github.com/PRIDE-Archive/pridepy.git
+
+pip install uv
+uv pip install -e .
+```
+
 
 如果你想了解Patpat的使用方法，欢迎继续阅读[快速上手](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment_zh)

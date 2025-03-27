@@ -13,8 +13,18 @@ For example, Patpat implemented *In-Silico* enzymatic to FASTA files by Pyteomic
 * [pandas](https://pandas.pydata.org/docs/)
 
 ### Install Patpat from PyPI
-```
+**Note: This way will not get the latest updates**
+```cmd
 pip install patpat
+```
+
+### Pull via GitHub and install dependencies via UV (recommended)
+Make sure you have the proper Python environment before installing (>=3.8)
+```cmd
+git clone https://github.com/PRIDE-Archive/pridepy.git
+
+pip install uv
+uv pip install -e .
 ```
 
 Next, dive into [Quick Start](https://github.com/henry-leo/Patpat/wiki/Patpat-Runtime-Environment)!
